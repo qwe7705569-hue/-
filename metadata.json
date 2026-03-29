@@ -1,0 +1,5 @@
+{
+  "name": "丼味屋 | 士林高CP值日式丼飯推薦",
+  "description": "位於台北市士林區德行東路的日式丼飯專賣店。現點現做、食材講究、高CP值，提供炙燒牛丼、人氣豚丼等美味選擇。立即導航或線上點餐！",
+  "requestFramePermissions": ["geolocation"]
+}
